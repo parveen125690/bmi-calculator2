@@ -1,0 +1,46 @@
+body{
+    margin : 100px 10px 10px 10px;
+    display : flex;
+    justify-content : center;
+    align-items : center;
+    background: linear-gradient(to right, rgb(208, 204, 200), rgb(156, 156, 192));
+}
+#button{
+    margin : 10px;
+    height : 27px;
+    width : 290px;
+    color : rgb(74, 72, 72);
+    border : 1px solid black;
+    background : white;
+    border-radius : 4px;
+    cursor : pointer;
+}
+#res{
+    margin : 10px;
+    height : 27px;
+    border : 1px solid black;
+    border-radius : 4px;
+}
+#height{
+    margin : 11px;
+    padding : 5px;
+    border : 1px solid rgb(0, 0, 0);
+    border-radius : 3px;
+}
+#weight{
+    margin : 11px;
+    padding : 5px;
+    border : 1px solid black;
+    border-radius : 3px;
+}
+.guide{
+    display: flex;
+    text-align : center;
+    flex-direction: column;
+    padding-right: 20px;
+}
+#p{
+    display : flex;
+    justify-content : center;
+    align-items : center;
+}

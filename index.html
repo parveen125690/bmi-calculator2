@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel = "stylesheet" href = "style.css"/>
+    <title>Document</title>
+</head>
+<body>
+    <div class = "container">
+        <h1 id = "p">BMI CALCULATOR</h1>
+        <input type = "text" placeholder="Height (cm)" id = "height"/>
+        <input type = "text" placeholder="Weight (kg)" id = "weight"/>
+        <br>
+        <button id="button" onclick = "calculateBMI()">CALCULATE</button>
+        <button id = "res" onclick="resetBMI()" style="background-color: rgb(233, 35, 35);">RESET</button>
+
+        <div id = "result"></div>
+        <h3 id = "p">BMI WEIGHT GUIDE</h3>
+        <div class = "guide">
+            <p id = "less"> Under weight = Less than 18.6</p>
+            <p id = "mod"> Normal weight = Between 18.6 and 24.9</p>
+            <p id = "above">Overweight = Above 24.9</p>
+        </div>
+    </div>
+</body>
+<script src = "index.js"></script>
+</html>
